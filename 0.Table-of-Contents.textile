@@ -5,7 +5,7 @@
 Sections                                                                                                                Page
 
 
-Table of Contents                                                                                                          2
+0. Table of Contents                                                                                                          
 1. Introduction
 1.1 Purpose
 1.2 Scope
