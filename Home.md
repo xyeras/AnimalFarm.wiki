@@ -11,5 +11,5 @@ Add-on features: history log, live update, login system
 
 Collaborators (username - name): xyeras - Elizabeth-Agnes Gaw, speedy1096 - Christopher Gonzalez, dulce-mezaf - Dulce Meza-Flores, kat-saldivar - Kathryn Saldivar
 
-Lab Agenda are kept in google drive****
-Weekly Sunday night meetings are perform using google meeting.****
+**Lab Agenda are kept in google drive**
+**Weekly Sunday night meetings are perform using google meeting.**
