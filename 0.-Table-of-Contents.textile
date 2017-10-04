@@ -31,3 +31,6 @@ Sections                                                                        
 3.3 Performance Requirements
 3.4 Design constraints 
 3.5 Software system attributes
+
+4.  Prioritization and Release Plan
+4.1 Choice of prioritization
