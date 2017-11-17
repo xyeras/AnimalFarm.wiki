@@ -3,7 +3,7 @@ Welcome to the AnimalFarm wiki!
 
 The purpose of this project is to create an application to record agricultural activity.
 
-CSCI 150 Project Lab 2 (4:30 PM - 5:20 PM)
+CSCI 150 Project Lab 2 (4:30 PM - 5:20 PM) **Team 9**
 
 Essential features: write in table sheets, make notification alerts, great user interface
 
