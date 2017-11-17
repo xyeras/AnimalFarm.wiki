@@ -8,3 +8,5 @@ Second Phase will be consist of testing each design
 Third Phase will be testing the interaction of Web page and data structure
 
 !https://www.draw.io/#Hxyeras%2FAnimalFarm%2Fmaster%2FFlowChart.
+
+!AnimalFarm/FlowChart.JPG!
