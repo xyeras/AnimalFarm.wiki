@@ -9,7 +9,7 @@ Essential features: write in table sheets, make notification alerts, great user 
 
 Add-on features: history log, live update, login system search by fields, ability to add or drop fields
 
-**Collaborators (username - name):** xyeras - Elizabeth-Agnes Gaw, **speedy1096 - Christopher Gonzalez**, dulce-mezaf - Dulce Meza-Flores, **kat-saldivar - Kathryn Saldivar**, eliace87 ->Elias Morales
+**Collaborators** (username - **name**): xyeras - **Elizabeth-Agnes Gaw**, speedy1096 - **Christopher Gonzalez**, dulce-mezaf - **Dulce Meza-Flores**, kat-saldivar - **Kathryn Saldivar**, eliace87 - **Elias Morales**
 
 ***
 **Lab Agendas are kept in google drive**
