@@ -1,4 +1,4 @@
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/FlowChart.JPG!**4.1 Choice of prioritization**
+**4.1 Choice of prioritization**
 ***
 
 The Scope of work for the first phase has been split into 2 groups: Web Design and data Design.
