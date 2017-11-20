@@ -12,18 +12,32 @@ user interface
 
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG)
                                Figure 1 - Index
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG)
                                Figure 2 - Home Page
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG)
                                Figure 3 - View Data Page
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG)
                                Figure 4 - Add Data Page
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/5.JPG)
                                Figure 5 - Edit Data Page 
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/6.JPG)
                                Figure 6 - Heat Check Needed
+
+
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/7.JPG)
                                Figure 7 - Complete Heat Check
+
+
 
     3.1.2 Hardware interfaces
 
@@ -47,56 +61,48 @@ This section includes the requirements that specify all the fundamental actions 
 3.2.1.1 Functional requirement 1.1
 
 **ID: FR1**
-
 TITLE: User/Client should be able to access Main page
 
 DESC: The application will be open to edit without the need of password
 
      
 **ID: FR2**
-
 TITLE: User can view Data
 
 DESC: User should be able to press a button in main page to view existing Data. User shall view a row(s) of data containing pen, notch, tag, date1, boar1, date2, boar2, heat, date3, line, newPen, comm.
 
 
 **ID: FR3**
-
 TITLE: User can Add Data
 
 DESC:  User can access a web page from main page where she/he can add data (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,newPen,comm)
 
     
 **ID: FR4**
-
 TITLE: User can Search Data
 
 DESC: The user should be able to search data entries by pressing a button in main page
 
      
 **ID: FR5**
-
 TITLE: Go Home button 
 
 DESC: Every web page should have a button to press so it can navigate to main page
 
 
 **ID: FR6**
-
 TITLE: Pop Up and displaying
 
 DESC: The user should be able to add data in a pop up style format while viewing the data structure getting fill up by current data.
 
      
 **ID: FR7**
-
 TITLE: Search Web Page Style
 
 DESC: An entry search should fine data and display it in bottom portion of the webpage. Once the data is found the user can choose 3 press buttons: go back to main page, delete row data, or edit selected row data.
 
      
 **ID: FR8**
-
 TITLE: Edit Press Button
 
 DESC: If the user presses the edit button from the Search Data page it should take the user back to the Add Data Page. User should be able to add more info to the data 
