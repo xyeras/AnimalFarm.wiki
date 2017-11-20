@@ -12,31 +12,18 @@ user interface
 
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG)
                                Figure 1 - Index
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG)
                                Figure 2 - Home Page
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG)
                                Figure 3 - View Data Page
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG)
                                Figure 4 - Add Data Page
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/5.JPG)
                                Figure 5 - Edit Data Page 
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/6.JPG)
                                Figure 6 - Heat Check Needed
-
-
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/7.JPG)
                                Figure 7 - Complete Heat Check
-
 
 
     3.1.2 Hardware interfaces
