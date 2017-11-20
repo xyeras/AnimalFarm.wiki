@@ -12,17 +12,13 @@ Add-on features: history log, live update, login system search by fields, abilit
 
 **Collaborators** 
 
-|username |**name**                |
-| ------- |:----------------------:| 
-|xyeras   |**Elizabeth-Agnes Gaw** | 
-
-speedy1096 - **Christopher Gonzalez**, 
-
-dulce-mezaf - **Dulce Meza-Flores**, 
-
-kat-saldivar - **Kathryn Saldivar**, 
-
-eliace87 - **Elias Morales**
+|username     |**name**                  |
+| ----------- |:------------------------:| 
+|xyeras       |**Elizabeth-Agnes Gaw**   | 
+|speedy1096   | **Christopher Gonzalez** | 
+|dulce-mezaf  | **Dulce Meza-Flores**    | 
+|kat-saldivar | **Kathryn Saldivar**     | 
+|eliace87     | **Elias Morales**        |
 
 ***
 **Lab Agendas are kept in google drive**
