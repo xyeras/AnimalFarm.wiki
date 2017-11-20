@@ -99,19 +99,36 @@ DESC: If the user presses the edit button from the Search Data page it should ta
 ***
 
 **3.3 Performance Requirements**
+The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.
 
+3.3.1 Prominent search feature
 
-Navigation of web pages should be smooth and fast (no more than 3 second to load entire page)
+**ID: QR1**
+TITLE: Navigation
+DESC: Navigation of web pages should be smooth and fast (no more than 3 second to load entire page)
 
 ***
 **3.4 Design constraints**
+This section includes the design constraints on the software caused by the hardware.
 
+3.4.1 Not compatible User equipment
 
+**ID: QR2 **
 Platforms may not be able to interact with data arrays
 
 ***
 **3.5 Software system attributes**
+The requirements in this section specify the required reliability, availability, security and maintainability of the software system.
 
+3.5.1 Reliability
+
+3.5.2 Availability
+
+3.5.3 Security
+
+3.5.4 Mantainability
+
+3.5.5 Portability
 
 GitHub
 
