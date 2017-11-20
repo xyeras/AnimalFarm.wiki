@@ -8,6 +8,5 @@ Second Phase will be consist of testing each design
 
 Third Phase will be testing the interaction of Web page and data structure
 
-!https://www.draw.io/#Hxyeras%2FAnimalFarm%2Fmaster%2FFlowChart.
-
-!AnimalFarm/FlowChart.JPG!
+**4.2 Release Plan**
+The initial release had the requirements that build up the foundation of the application were included, together with the most highly prioritized requirements and their dependencies.
