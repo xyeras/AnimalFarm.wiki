@@ -1,5 +1,6 @@
 **4.1 Choice of prioritization**
-***
+This section discusses the choice of prioritization methods and gives a suggestion of how the release plan for these requirements could look like.
+
 
 The Scope of work for the first phase has been split into 2 groups: Web Design and data Design.
 
