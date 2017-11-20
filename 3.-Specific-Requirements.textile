@@ -10,7 +10,7 @@ user interface
 
           User will track data using a web application vs current paper methods
 
-![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG)
+!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
                                Figure 1 - Index
 ![](https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG)
                                Figure 2 - Home Page
