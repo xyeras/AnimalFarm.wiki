@@ -139,6 +139,3 @@ Google Drive
 Google Meeting
 
 ***
-
-***Flow Chart***
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/FlowChart.JPG!
