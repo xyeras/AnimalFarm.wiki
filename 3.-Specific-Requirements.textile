@@ -172,15 +172,14 @@ DESC: If the user presses the edit button from the Search Data page it shall tak
 
 **3.3 Non-Functional Requirements**
 **ID: NFR1**
-TITLE: Pop Up and displaying
+TITLE: fast response time
 
-DESC: The user shall be able to add data in a pop up style format while viewing the data structure getting fill up by current data.
-
+DESC: The data shall be retrieved from the database and displayed within 3 seconds.
      
 **ID: NFR2**
-TITLE: Search Web Page Style
+TITLE: Easy navigation
 
-DESC: An entry search shall fine data and display it in bottom portion of the webpage. Once the data is found the user shall choose 3 press buttons: go back to main page, delete row data, or edit selected row data.
+DESC: The user shall easily navigate the website.
 
 ***
 
