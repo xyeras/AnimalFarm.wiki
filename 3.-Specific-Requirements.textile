@@ -107,14 +107,14 @@ DEP: FR1
 **ID: FR3**
 TITLE: User shall Add Data
 
-DESC:  User shall access a web page from main page where they shall add data (pen,notch, tag,date1,boar1) *Reference FR2
+DESC:  User shall access a web page from main page where they shall add data (pen,notch, tag,date1,boar1) *Reference FR2 for data descriptions
 
 DEP: FR1
 
 **ID: FR4**
 TITLE: User Search Data
 
-DESC: The user shall be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) *Reference FR2 and edit them by pressing a button in main page
+DESC: The user shall be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions and edit them by pressing a button in main page
 
 DEP: FR1,FR5
     
@@ -130,14 +130,14 @@ DEP: FR1,FR4
 **ID: FR6**
 TITLE: SECOND INSEMINATION add data page
 
-DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) **Reference FR2 for data descriptions
 
 DEP: FR5
 
 **ID: FR7**
 TITLE: LAST 3 COLUNMS add data page
 
-DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) **Reference FR2 for data descriptions
 
 
 **ID: FR8**
@@ -150,7 +150,7 @@ DEP: FR1
 **ID: FR9**
 TITLE: User shall edit rows that needs a heat check
 
-DESC: The user shall edit the heat,line,newPen, and comm fields. *Reference FR2
+DESC: The user shall edit the heat,line,newPen, and comm fields. **Reference FR2 for data descriptions
 
 DEP: FR1,FR7
      
