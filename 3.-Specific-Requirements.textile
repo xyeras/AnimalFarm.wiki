@@ -126,12 +126,6 @@ DESC: The user shall be able to search data entries and edit them by row. If pen
 
 DEP: FR1,FR4
 
-**ID: FR6**
-TITLE: SECOND INSEMINATION add data page
-
-DESC: User add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
-
-DEP: FR5
 
 **ID: FR6**
 TITLE: SECOND INSEMINATION add data page
@@ -145,20 +139,21 @@ TITLE: LAST 3 COLUNMS add data page
 
 DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
 
+
 **ID: FR8**
-TITLE: Go Home button 
-
-DESC: Every web page shall have a button to press so it shall navigate to main page
-
-DEP: FR1
-
-**ID: FR9**
 TITLE: User shall view heat checks 
 
 DESC: The user shall be able to view which rows need a heat check that date (20 days after a row has been edited for the second time). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
 DEP: FR1
      
+**ID: FR9**
+TITLE: Go Home button 
+
+DESC: Every web page shall have a button to press so it shall navigate to main page
+
+DEP: FR1
+
 **ID: FR10**
 TITLE: User shall edit rows that needs a heat check
 
