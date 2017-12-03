@@ -61,6 +61,7 @@ Figure 7 is where the user is able to finish the log of animal and complete its 
           Internet connection is require for user to log into server domain to access data
 
 ***
+**Class Diagram**
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/AnimalFarm%20Class%20Diagram.png!
 
 **3.2 Functional Requirements**
