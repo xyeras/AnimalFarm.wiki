@@ -12,6 +12,9 @@ user interface
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
                                Figure 1 - Index
+
+Figure 1 is the intro page to the application. It contains details and credits.
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG!
                                Figure 2 - Home Page
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG!
