@@ -2,11 +2,11 @@ This section contains all of the functional and quality requirements of the syst
 description of the system and all its features. 
 
 **3.1 External interface Requirements**
-This section provides a detailed description of all inputs into and outputs from the system. It also gives a
-description of the hardware, software and communication interfaces and provides basic prototypes of the
-user interface
+This section provides a detailed description of all inputs into and outputs from the system. It also gives a description of the hardware, software and communication interfaces and provides basic prototypes of the user interface
 
     3.1.1 User interfaces
+
+!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/USe_case.JPG!
 
           User shall track data using a web application vs current paper methods
 
