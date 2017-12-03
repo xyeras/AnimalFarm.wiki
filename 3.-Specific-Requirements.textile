@@ -17,16 +17,31 @@ Figure 1 is the intro page to the application. It contains details and credits.
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG!
                                Figure 2 - Home Page
+Figure 2 home page where the user can select to view existing data, add data, edit data, or came back to check on heat checks of animals
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG!
                                Figure 3 - View Data Page
+Figure 3 is the View data page where data logs can be view. The data is sort with the latest entries showing in top of the list
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG!
                                Figure 4 - Add Data Page
+
+Figure 4 is the Add Data Page where the user is able to input data logs. Has each input is enter the section is disable and the next section is enable so user is not allow to double entry same section.
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/5.JPG!
                                Figure 5 - Edit Data Page 
+
+Figure 5 is Edit page, here the data logs are sort in latest firsts. The user is also aid with a search box to make the logs easier to find. Once the log is found the user can select the row and transfer the data to the add data page where the row data can be edit. 
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/6.JPG!
                                Figure 6 - Heat Check Needed
+
+Figure 6 is the page where the user can check what animal is for heat check. This heat check is enable after 20 days from the second editing to a datalog.
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/7.JPG!
                                Figure 7 - Complete Heat Check
+
+Figure 7 is where the user is able to finish the log of animal and complete its heat check.
 
 
     3.1.2 Hardware interfaces
