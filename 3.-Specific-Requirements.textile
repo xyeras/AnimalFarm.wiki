@@ -88,9 +88,9 @@ DESC:  User can access a web page from main page where she/he can add data (pen,
 
     
 **ID: FR4**
-TITLE: User can Search Data
+TITLE: User can Edit Data
 
-DESC: The user should be able to search data entries by pressing a button in main page
+DESC: The user should be able to search data entries and edit them by pressing a button in main page
 
      
 **ID: FR5**
