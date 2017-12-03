@@ -8,7 +8,7 @@ user interface
 
     3.1.1 User interfaces
 
-          User will track data using a web application vs current paper methods
+          User shall track data using a web application vs current paper methods
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
                                Figure 1 - Index
@@ -50,7 +50,7 @@ Figure 7 is where the user is able to finish the log of animal and complete its 
 
     3.1.2 Hardware interfaces
 
-          The application will be able to run in any basic smart device in desktop view (responsive)
+          The application shall be able to run in any basic smart device in desktop view (responsive)
 
     3.1.3 Software interfaces
 
@@ -102,52 +102,75 @@ newPen: if the boar was moved to a different pen
 
 comm: what type of insemination was used and who did it
 
+DEP: FR1
 
 **ID: FR3**
 TITLE: User shall Add Data
 
-DESC:  User shall access a web page from main page where they shall add data (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+DESC:  User shall access a web page from main page where they shall add data (pen,notch, tag,date1,boar1) *Reference FR2
 
+DEP: FR1
 
 **ID: FR4**
 TITLE: User Search Data
 
 DESC: The user shall be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) *Reference FR2 and edit them by pressing a button in main page
 
-DEP: FR5
+DEP: FR1,FR5
     
 
 **ID: FR5**
 TITLE: User shall Edit Data
 
-DESC: The user shall be able to search data entries and edit them by pressing a button in main page
+DESC: The user shall be able to search data entries and edit them by row. If pen,notch,tag,date1, and boar1 fields are filled in then when the row is selected that "SECOND INSEMINATION" button will be activated, otherwise "EDIT LAST 3 COLUMNS" will be activated.
 
-DEP: FR4
-
+DEP: FR1,FR4
 
 **ID: FR6**
+TITLE: SECOND INSEMINATION add data page
+
+DESC: User add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+
+DEP: FR5
+
+**ID: FR6**
+TITLE: SECOND INSEMINATION add data page
+
+DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+
+DEP: FR5
+
+**ID: FR7**
+TITLE: LAST 3 COLUNMS add data page
+
+DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
+
+**ID: FR8**
 TITLE: Go Home button 
 
 DESC: Every web page shall have a button to press so it shall navigate to main page
 
+DEP: FR1
 
-**ID: FR7**
+**ID: FR9**
 TITLE: User shall view heat checks 
 
 DESC: The user shall be able to view which rows need a heat check that date (20 days after a row has been edited for the second time). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
+DEP: FR1
      
-**ID: FR8**
+**ID: FR10**
 TITLE: User shall edit rows that needs a heat check
 
-DESC: The user shall edit the heat,line,newPen, and comm field. *Reference FR2
+DESC: The user shall edit the heat,line,newPen, and comm fields. *Reference FR2
 
-DEP: FR7
+DEP: FR1,FR7
 
-**ID: FR9**
+**ID: FR11**
 TITLE: Edit Press Button
 
 DESC: If the user presses the edit button from the Search Data page it shall take the user back to the Add Data Page. User shall be able to add more info to the data 
+
 
 ***  
 
