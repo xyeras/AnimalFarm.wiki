@@ -18,12 +18,12 @@ Figure 1 is the intro page to the application. It contains details and credits.
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG!
                                Figure 2 - Home Page
 
-Figure 2 home page where the user can select to view existing data, add data, edit data, or came back to check on heat checks of animals
+Figure 2 home page where the user shall select to view existing data, add data, edit data, or came back to check on heat checks of animals
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG!
                                Figure 3 - View Data Page
 
-Figure 3 is the View data page where data logs can be view. The data is sort with the latest entries showing in top of the list
+Figure 3 is the View data page where data logs shall be view. The data is sort with the latest entries showing in top of the list
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG!
                                Figure 4 - Add Data Page
@@ -33,12 +33,12 @@ Figure 4 is the Add Data Page where the user is able to input data logs. Has eac
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/5.JPG!
                                Figure 5 - Edit Data Page 
 
-Figure 5 is Edit page, here the data logs are sort in latest firsts. The user is also aid with a search box to make the logs easier to find. Once the log is found the user can select the row and transfer the data to the add data page where the row data can be edit. 
+Figure 5 is Edit page, here the data logs are sort in latest firsts. The user is also aid with a search box to make the logs easier to find. Once the log is found the user shal select the row and transfer the data to the add data page where the row data shall be edit. 
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/6.JPG!
                                Figure 6 - Heat Check Needed
 
-Figure 6 is the page where the user can check what animal is for heat check. This heat check is enable after 20 days from the second editing to a datalog.
+Figure 6 is the page where the user shall check what animal is for heat check. This heat check is enable after 20 days from the second editing to a datalog.
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/7.JPG!
                                Figure 7 - Complete Heat Check
@@ -70,35 +70,57 @@ This section includes the requirements that specify all the fundamental actions 
 3.2.1.1 Functional requirement 1.1
 
 **ID: FR1**
-TITLE: User/Client should be able to access Main page
+TITLE: User/Client shall be able to access Main page
 
-DESC: The application will be open to edit without the need of password
+DESC: The application shall be open to access without the need of password. Ih this page the user shall have access to buttons that shall take them to view data, add data, edit data, and heat checks (shows the number of heat checks for that date).
 
      
 **ID: FR2**
-TITLE: User can view Data
+TITLE: User shall view Data
 
-DESC: User should be able to press a button in main page to view existing Data. User shall view a row(s) of data containing pen, notch, tag, date1, boar1, date2, boar2, heat, date3, line, newPen, comm.
+DESC: User shall be able to press a button in main page to view existing Data. User shall view a row(s) of data containing pen, notch, tag, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. 
+
+pen: which pen the pregnant pig is in
+
+notch: a numbering system for pig on their ear (which litter of the year and what # of the litter in order of birth)
+
+tag: an identification mark for a pig
+
+date1: the first date the boar in the pen was inseminated 
+
+boar1: the sperm of the boar that was used to inseminate the boar in the pen on date1
+
+date2: the day after date1, the 2nd day the boar in the pen was inseminated (could be the sperm of boar1 or a different boar's sperm)
+
+heat: mark that the temperature of the pig was okay
+
+date3: the date the heat (heat check) was done or shall be on
+
+line: an additional comment section
+
+newPen: if the boar was moved to a different pen
+
+comm: what type of insemination was used and who did it
 
 
 **ID: FR3**
-TITLE: User can Add Data
+TITLE: User shall Add Data
 
-DESC:  User can access a web page from main page where she/he can add data (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,newPen,comm)
+DESC:  User shall access a web page from main page where they shall add data (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,newPen,comm) *Reference FR2
 
 
 **ID: FR4**
 TITLE: User Search Data
 
-DESC: The user should be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) and edit them by pressing a button in main page
+DESC: The user shall be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) *Reference FR2 and edit them by pressing a button in main page
 
 DEP: FR5
     
 
 **ID: FR5**
-TITLE: User can Edit Data
+TITLE: User shall Edit Data
 
-DESC: The user should be able to search data entries and edit them by pressing a button in main page
+DESC: The user shall be able to search data entries and edit them by pressing a button in main page
 
 DEP: FR4
 
@@ -106,61 +128,74 @@ DEP: FR4
 **ID: FR6**
 TITLE: Go Home button 
 
-DESC: Every web page should have a button to press so it can navigate to main page
+DESC: Every web page shall have a button to press so it shall navigate to main page
 
 
 **ID: FR7**
-TITLE: Pop Up and displaying
+TITLE: User shall view heat checks 
 
-DESC: The user should be able to add data in a pop up style format while viewing the data structure getting fill up by current data.
+DESC: The user shall be able to view which rows need a heat check that date (20 days after a row has been edited for the second time). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
      
 **ID: FR8**
-TITLE: Search Web Page Style
+TITLE: User shall edit rows that needs a heat check
 
-DESC: An entry search should fine data and display it in bottom portion of the webpage. Once the data is found the user can choose 3 press buttons: go back to main page, delete row data, or edit selected row data.
+DESC: The user shall edit the heat,line,newPen, and comm field. *Reference FR2
 
-     
+DEP: FR7
+
 **ID: FR9**
 TITLE: Edit Press Button
 
-DESC: If the user presses the edit button from the Search Data page it should take the user back to the Add Data Page. User should be able to add more info to the data 
+DESC: If the user presses the edit button from the Search Data page it shall take the user back to the Add Data Page. User shall be able to add more info to the data 
+
+***  
+
+**3.3 Non-Functional Requirements**
+**ID: NFR1**
+TITLE: Pop Up and displaying
+
+DESC: The user shall be able to add data in a pop up style format while viewing the data structure getting fill up by current data.
 
      
+**ID: NFR2**
+TITLE: Search Web Page Style
+
+DESC: An entry search shall fine data and display it in bottom portion of the webpage. Once the data is found the user shall choose 3 press buttons: go back to main page, delete row data, or edit selected row data.
 
 ***
 
-**3.3 Performance Requirements**
+**3.4 Performance Requirements**
 The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.
 
-3.3.1 Prominent search feature
+3.4.1 Prominent search feature
 
 **ID: QR1**
 TITLE: Navigation
-DESC: Navigation of web pages should be smooth and fast (no more than 3 second to load entire page)
+DESC: Navigation of web pages shall be smooth and fast (no more than 3 second to load entire page)
 
 ***
-**3.4 Design constraints**
+**3.5 Design constraints**
 This section includes the design constraints on the software caused by the hardware.
 
-3.4.1 Not compatible User equipment
+3.5.1 Not compatible User equipment
 
 **ID: QR2 **
 Platforms may not be able to interact with data arrays
 
 ***
-**3.5 Software system attributes**
+**3.6 Software system attributes**
 The requirements in this section specify the required reliability, availability, security and maintainability of the software system.
 
-3.5.1 Reliability
+3.6.1 Reliability
 
-3.5.2 Availability
+3.6.2 Availability
 
-3.5.3 Security
+3.6.3 Security
 
-3.5.4 Mantainability
+3.6.4 Mantainability
 
-3.5.5 Portability
+3.6.5 Portability
 
 GitHub
 
