@@ -86,32 +86,42 @@ TITLE: User can Add Data
 
 DESC:  User can access a web page from main page where she/he can add data (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,newPen,comm)
 
-    
+
 **ID: FR4**
+TITLE: User Search Data
+
+DESC: The user should be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) and edit them by pressing a button in main page
+
+DEP: FR5
+    
+
+**ID: FR5**
 TITLE: User can Edit Data
 
 DESC: The user should be able to search data entries and edit them by pressing a button in main page
 
-     
-**ID: FR5**
+DEP: FR4
+
+
+**ID: FR6**
 TITLE: Go Home button 
 
 DESC: Every web page should have a button to press so it can navigate to main page
 
 
-**ID: FR6**
+**ID: FR7**
 TITLE: Pop Up and displaying
 
 DESC: The user should be able to add data in a pop up style format while viewing the data structure getting fill up by current data.
 
      
-**ID: FR7**
+**ID: FR8**
 TITLE: Search Web Page Style
 
 DESC: An entry search should fine data and display it in bottom portion of the webpage. Once the data is found the user can choose 3 press buttons: go back to main page, delete row data, or edit selected row data.
 
      
-**ID: FR8**
+**ID: FR9**
 TITLE: Edit Press Button
 
 DESC: If the user presses the edit button from the Search Data page it should take the user back to the Add Data Page. User should be able to add more info to the data 
