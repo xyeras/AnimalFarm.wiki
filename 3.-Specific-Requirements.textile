@@ -17,10 +17,12 @@ Figure 1 is the intro page to the application. It contains details and credits.
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG!
                                Figure 2 - Home Page
+
 Figure 2 home page where the user can select to view existing data, add data, edit data, or came back to check on heat checks of animals
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG!
                                Figure 3 - View Data Page
+
 Figure 3 is the View data page where data logs can be view. The data is sort with the latest entries showing in top of the list
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG!
@@ -42,6 +44,8 @@ Figure 6 is the page where the user can check what animal is for heat check. Thi
                                Figure 7 - Complete Heat Check
 
 Figure 7 is where the user is able to finish the log of animal and complete its heat check.
+
+
 
 
     3.1.2 Hardware interfaces
