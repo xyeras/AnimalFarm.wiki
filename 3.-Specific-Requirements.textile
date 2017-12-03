@@ -146,20 +146,21 @@ TITLE: User shall view heat checks
 DESC: The user shall be able to view which rows need a heat check that date (20 days after a row has been edited for the second time). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
 DEP: FR1
-     
+
 **ID: FR9**
+TITLE: User shall edit rows that needs a heat check
+
+DESC: The user shall edit the heat,line,newPen, and comm fields. *Reference FR2
+
+DEP: FR1,FR7
+     
+**ID: FR10**
 TITLE: Go Home button 
 
 DESC: Every web page shall have a button to press so it shall navigate to main page
 
 DEP: FR1
 
-**ID: FR10**
-TITLE: User shall edit rows that needs a heat check
-
-DESC: The user shall edit the heat,line,newPen, and comm fields. *Reference FR2
-
-DEP: FR1,FR7
 
 **ID: FR11**
 TITLE: Edit Press Button
