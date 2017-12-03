@@ -209,11 +209,19 @@ The requirements in this section specify the required reliability, availability,
 
 3.6.1 Reliability
 
+To be cover in CSCI 152
+
 3.6.2 Availability
+
+To be cover in CSCI 152
 
 3.6.3 Security
 
+To be cover in CSCI 152
+
 3.6.4 Mantainability
+
+To be cover in CSCI 152
 
 3.6.5 Portability
 
