@@ -139,7 +139,7 @@ DEP: FR5
 **ID: FR7**
 TITLE: LAST 3 COLUNMS add data page
 
-DESC: User shall add data (date2,boar2,heat,date3,line,newPen,comm) **Reference FR2 for data descriptions
+DESC: User shall add or replace data from the last 3 columns (line,newPen,comm) **Reference FR2 for data descriptions
 
 
 **ID: FR8**
@@ -162,12 +162,6 @@ TITLE: Go Home button
 DESC: Every web page shall have a button to press so it shall navigate to main page
 
 DEP: FR1
-
-
-**ID: FR11**
-TITLE: Edit Press Button
-
-DESC: If the user presses the edit button from the Search Data page it shall take the user back to the Add Data Page. User shall be able to add more info to the data 
 
 
 ***  
@@ -209,19 +203,19 @@ The requirements in this section specify the required reliability, availability,
 
 3.6.1 Reliability
 
-To be cover in CSCI 152
+To be covered in CSCI 152
 
 3.6.2 Availability
 
-To be cover in CSCI 152
+To be covered in CSCI 152
 
 3.6.3 Security
 
-To be cover in CSCI 152
+To be covered in CSCI 152
 
 3.6.4 Mantainability
 
-To be cover in CSCI 152
+To be covered in CSCI 152
 
 3.6.5 Portability
 
