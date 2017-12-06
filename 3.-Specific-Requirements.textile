@@ -8,9 +8,6 @@ This section provides a detailed description of all inputs into and outputs from
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/Use%20Case%20Diagram%20Csci%20150%20-%20Page%201%20(3).jpeg!
           User shall track data using a web application vs current paper methods
-
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
-
 Use Case Description
 Description of Overall System:
 
@@ -42,7 +39,7 @@ List all of the situations where the system has failed or has ended processing b
 2. Trying to search through data that has not yet been entered
 3. Trying to do heat check before adding data for the second time 
 
-
+!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
 
                                Figure 1 - Index
 
