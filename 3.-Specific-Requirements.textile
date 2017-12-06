@@ -6,7 +6,7 @@ This section provides a detailed description of all inputs into and outputs from
 
     3.1.1 User interfaces
 
-!AnimalFarm/Use Case Diagram Csci 150 - Page 1 (3).jpeg!
+!https://github.com/xyeras/AnimalFarm/Use Case Diagram Csci 150 - Page 1 (3).jpeg!
 
           User shall track data using a web application vs current paper methods
 
