@@ -10,6 +10,40 @@ This section provides a detailed description of all inputs into and outputs from
           User shall track data using a web application vs current paper methods
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
+
+Use Case Description
+Description of Overall System:
+
+The user will access the homepage of the application. The user will then add data for the first time. The user will then be able to edit data by searching for the data they wish to edit either by the categories in the drop menu or by free-text search. User will select the row they wish to edit and will either add data for the second time or will add/replace the last 3 columns of the data. Each of these options is predicted based on what the user has already entered. The user will be able to view heat checks that are due the day the application is accessed and complete it. 
+
+Actor:
+The person doing data collection inside the swine unit for Fresno State
+
+
+Extensions:
+Use cases that use the “extend” word
+1. If it has been 20 days after the insemination occurred then display the available heat checks that are needed the day that the application is accessed 
+2. If user would like to view the most recent entries they may do so at anytime through “View Data” option on home, add data for first time, and edit data page .
+
+Preconditions:
+Conditions that absolutely must be true for system to start operating
+1. Since this is an online application there needs to be an internet connection.
+2. The must be a group of pigs to do data collection for
+
+
+Goals (successful conclusion):
+1. Easy data collection entry
+2. Easy data collection access for view or editing 
+3. Heat check is calculated automatically for user to easily complete the day its needed 
+
+Failed Conclusion:
+List all of the situations where the system has failed or has ended processing before it would go through the entire use case 
+1. Trying to complete non-existent heat checks 
+2. Trying to search through data that has not yet been entered
+3. Trying to do heat check before adding data for the second time 
+
+
+
                                Figure 1 - Index
 
 Figure 1 is the intro page to the application. It contains details and credits.
