@@ -39,6 +39,8 @@ List all of the situations where the system has failed or has ended processing b
 2. Trying to search through data that has not yet been entered
 3. Trying to do heat check before adding data for the second time 
 
+
+
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
 
                                Figure 1 - Index
