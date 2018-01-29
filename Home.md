@@ -14,6 +14,7 @@ Login based system (faculty & staff and students & IT)
 encryption & decryption
 data analytics 
 edit history 
+
 **Team 9 Collaborators:** 
 
 |username     |**name**                  |
