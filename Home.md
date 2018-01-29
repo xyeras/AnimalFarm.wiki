@@ -9,7 +9,11 @@ Essential features: write in table sheets, make notification alerts, great user 
 
 Add-on features: history log, live update, login system search by fields, ability to add or drop fields
 
-
+CSCI 152 
+Login based system (faculty & staff and students & IT)
+encryption & decryption
+data analytics 
+edit history 
 **Team 9 Collaborators:** 
 
 |username     |**name**                  |
