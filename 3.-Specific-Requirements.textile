@@ -114,7 +114,7 @@ DESC: This page will require that a user has logged in. On this page the user sh
 **ID: FR3**
 TITLE: User shall view Data
 
-DESC: User shall be able to press a button in main page to view existing Data. User shall view a row(s) of data containing pen, notch, tag, breed, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. 
+DESC: User shall be able to press a button in main page to view their existing Data. User shall view a row(s) of data containing pen, notch, tag, breed, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. 
 
 pen: which pen the pregnant pig is in
 
@@ -152,7 +152,7 @@ DEP: FR2
 **ID: FR5**
 TITLE: User Search Data
 
-DESC: The user shall be able to search data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions and edit them by pressing a button in main page
+DESC: The user shall be able to search their data entries by keywords or drop down menu options (pen,notch, tag,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions and edit them by pressing a button in main page
 
 DEP: FR2,FR6
     
@@ -160,7 +160,7 @@ DEP: FR2,FR6
 **ID: FR6**
 TITLE: User shall Edit Data
 
-DESC: The user shall be able to search data entries and edit them by row. If pen,notch,tag,date1, and boar1 fields are filled in then when the row is selected that "SECOND INSEMINATION" button will be activated, otherwise "EDIT LAST 3 COLUMNS" will be activated.
+DESC: The user shall be able to search their data entries and edit them by row. If pen,notch,tag,date1, and boar1 fields are filled in then when the row is selected that "SECOND INSEMINATION" button will be activated, otherwise "EDIT LAST 3 COLUMNS" will be activated.
 
 DEP: FR2,FR5
 
