@@ -14,3 +14,9 @@ The Scope of work for the first phase has been split into 2 groups: (Christopher
 
 **4.2 Release Plan**
 The initial release had the requirements that build up the foundation of the application were included, together with the most highly prioritized requirements and their dependencies.
+
+The first sprint prioritized editing the final product from the first semester, to make it more like how our customer would like. This involved both removing and refactoring features from the first product.
+
+The second sprint focused on having a functional login system, and making sure that each page with important information can only be accesses by those with logins, and each logged in user can only see and edit their own information.
+
+The third sprint focused on testing the back end of the website, as the front end of the website will be tested out by our client.
