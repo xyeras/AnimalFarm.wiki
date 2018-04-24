@@ -85,7 +85,7 @@ Figure 7 is the page where the user shall check the heat of the animals listed r
 !https://github.com/xyeras/AnimalFarm/blob/1124f672f4e8d65c0b8fd418687a014b20e73365/comHeatCheck.PNG!
                                Figure 8 - Complete Heat Check
 
-Figure 8 is where the user is able to finish the log of animal and complete its heat check. This page shall only be accessible through the Heat Checks page (Figure 7). 
+Figure 8 is where the user is able to finish the log of animal and complete its heat check. This page shall only be accessible through the Heat Checks Needed page (Figure 7). The user shall only be able to edit the following fields: Heat, Line, New Pen, and Comments. 
 
 
 
