@@ -40,8 +40,7 @@ List all of the situations where the system has failed or has ended processing b
 
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
-!https://github.com/xyeras/AnimalFarm/home page.PNG!
-
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/home%20page.PNG!
                                Figure 1 - Index
 
 Figure 1 is the intro page to the application. It contains details and credits.
