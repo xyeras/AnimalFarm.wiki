@@ -54,7 +54,7 @@ Figure 2 is the dashboard, here the user shall have the option to select from th
 !https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/viewRecent.PNG!
                                Figure 3 - View Data Page
 
-Figure 3 is the View data page where data logs shall be viewed. The data is sort with the latest entries showing in top of the list. The data analysis of the type of breed shall also be viewed from this page. Each data log is specific to the user. They shall only see the data that the user adds. 
+Figure 3 is the View data page where data logs shall be viewed. The data is sorted by displaying the latest entries at the top of the list. The data analysis of the type of breed shall also be viewed from this page. The pie chart shall dispaly the number of each breed type the user has entered. Each data log is specific to the user. They shall only see the data that the user adds in the add data page (Figure 4 & 4.1) . 
 
 !https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/addData(1).PNG!
                                Figure 4 - Add Data Page (Part 1)
@@ -62,7 +62,7 @@ Figure 3 is the View data page where data logs shall be viewed. The data is sort
 !https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/addData(2).PNG!
                                Figure 4.1 - Add Data Page (Part 2)
 
-Figure 4 and 4.1 is the Add Data Page where the user is able to input data logs. The input is simply entered into the text fields , when it comes to the date fields a small calendar will display for the user to pick a date. Submission in this page shall give the user the option of adding another entry or of going back to the dashboard (home).
+Figure 4 and 4.1 is the Add Data Page where the user is able to input data logs. The input is simply entered into the text fields , when it comes to the date fields a small calendar will display for the user to pick a date. Submission in this page shall give the user the option of adding another entry or of going back to the dashboard (Figure 2).
 
 !https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/editData.PNG!
                                Figure 5 - Edit Data Page 
