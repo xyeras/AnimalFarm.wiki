@@ -38,42 +38,54 @@ List all of the situations where the system has failed or has ended processing b
 2. Trying to search through data that has not yet been entered
 
 
-
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
 !https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/home%20page.PNG!
-                               Figure 1 - Index
+                               Figure 1 - Index (part 1) 
 
-Figure 1 is the intro page to the application. It contains details and credits.
+!https://github.com/xyeras/AnimalFarm/blob/1977c7ffb7db8cb7a47e7b30ce963733a77d591f/home%20page%20(2).PNG!
+                               Figure 1.1 - Index (part 2) 
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/2.JPG!
-                               Figure 2 - Home Page
+Figure 1 and 1.1 is the intro page to the application. It contains details and credits. The user shall register and login from this page.
 
-Figure 2 home page where the user shall select to view existing data, add data, edit data, or came back to check on heat checks of animals
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/dashboard.PNG!                               
+                                  Figure 2 - Dashboard
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/3.JPG!
+Figure 2 is the dashboard, here the user shall have the option to select from the following options: view existing data, add data, edit data, or check heat of the animal. This is the main hub for the user. They shall  be able to logout or view their account settings as well. 
+
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/viewRecent.PNG!
                                Figure 3 - View Data Page
 
-Figure 3 is the View data page where data logs shall be view. The data is sort with the latest entries showing in top of the list
+Figure 3 is the View data page where data logs shall be viewed. The data is sort with the latest entries showing in top of the list. The data analysis of the type of breed shall also be viewed from this page. Each data log is specific to the user. They shall only see the data that the user adds. 
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/4.JPG!
-                               Figure 4 - Add Data Page
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/addData(1).PNG!
+                               Figure 4 - Add Data Page (Part 1)
 
-Figure 4 is the Add Data Page where the user is able to input data logs. Has each input is enter the section is disable and the next section is enable so user is not allow to double entry same section.
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/addData(2).PNG!
+                               Figure 4.1 - Add Data Page (Part 2)
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/5.JPG!
+Figure 4 and 4.1 is the Add Data Page where the user is able to input data logs. The input is simply entered into the text fields , when it comes to the date fields a small calendar will display for the user to pick a date. Submission in this page shall give the user the option of adding another entry or of going back to the dashboard (home).
+
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/editData.PNG!
                                Figure 5 - Edit Data Page 
 
-Figure 5 is Edit page, here the data logs are sort in latest firsts. The user is also aid with a search box to make the logs easier to find. Once the log is found the user shal select the row and transfer the data to the add data page where the row data shall be edit. 
+Figure 5 is Edit page, here the data logs are sorted according to latest additions first. The user is also aided with a search box that allows you to search specifically for a certain field or default to all fields to make the logs easier to find. Once the log is found the user shall select the row and transfer the data to the add more data (Figure 6) page where the row data shall be edited. 
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/6.JPG!
-                               Figure 6 - Heat Check Needed
+!https://github.com/xyeras/AnimalFarm/blob/2a6289dda70f9658675abf4f7a01b0a3e9091003/addMore%20(1).PNG!
+                                Figure 6 - Add More Page (Part 1)
 
-Figure 6 is the page where the user shall check what animal is for heat check. This heat check is enable after 20 days from the second editing to a datalog.
+!https://github.com/xyeras/AnimalFarm/blob/2a6289dda70f9658675abf4f7a01b0a3e9091003/addMore%20(2).PNG!
+                                Figure 6.1 - Add More Page (Part 2)
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/7.JPG!
-                               Figure 7 - Complete Heat Check
+Figure 6 and 6.1 is the add more page, the user is taken here when they select a row to edit in the edit data page (Figure 5). Same idea as the add page (Figure 4 & 4.1) but fields are overwritten if they were previously filled or filled in if they were blank. For the Date 3 field, the user shall be informed of what the date is 20 days after "today's date". Again, all the the date fields will display a small calendar where the user shall pick a date. 
 
-Figure 7 is where the user is able to finish the log of animal and complete its heat check.
+!https://github.com/xyeras/AnimalFarm/blob/2d726de9b18a44daf2d78f075b6ca3ef39abb724/checkHeat.PNG!
+                               Figure 7 - Heat Check Needed
+
+Figure 7 is the page where the user shall check the heat of the animals listed ready for a heat check. This heat check is enabled after 20 days from the second editing to a data-log. When animals are available for a heat check in this page the dashboard (Figure 2) shall display the number to the user. The user shall select the row they wish to complete the heat check for, which will take them to the "Complete Heat Check" page (Figure 8).
+
+!https://github.com/xyeras/AnimalFarm/blob/1124f672f4e8d65c0b8fd418687a014b20e73365/comHeatCheck.PNG!
+                               Figure 8 - Complete Heat Check
+
+Figure 8 is where the user is able to finish the log of animal and complete its heat check. This page shall only be accessible through the Heat Checks page (Figure 7). 
 
 
 
