@@ -185,7 +185,7 @@ DESC: User shall add data (pen,notch, tag,breed,date1,boar1,date2,boar2,heat,dat
 **ID: FR8**
 TITLE: User shall view heat checks 
 
-DESC: The user shall be able to view which rows need a heat check that date (20 days after a row has been edited for the second time). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
+DESC: The user shall be able to view which rows need a heat check that date (Date3: 20 days after Date2). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
 DEP: FR2
 
@@ -194,7 +194,7 @@ TITLE: User shall edit rows that needs a heat check
 
 DESC: The user shall edit the heat,line,newPen, and comm fields. **Reference FR2 for data descriptions
 
-DEP: FR2,FR7
+DEP: FR2,FR8
      
 **ID: FR10**
 TITLE: Go Home button 
