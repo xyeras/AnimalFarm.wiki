@@ -126,7 +126,7 @@ DESC: This page will require that a user has logged in. On this page the user sh
 **ID: FR3**
 TITLE: User shall view Data
 
-DESC: User shall be able to press a button in main page to view their existing Data. User shall view a row(s) of data containing pen, notch, tag, breed, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. 
+DESC: User shall be able to press a button in main page to view their existing Data. User shall view a row(s) of data containing pen, notch, tag, breed, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. They shall be able to view a pie chart of the number of different breeds in the database.
 
 pen: which pen the pregnant pig is in
 
