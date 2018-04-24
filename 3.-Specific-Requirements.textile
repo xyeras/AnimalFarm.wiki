@@ -40,7 +40,7 @@ List all of the situations where the system has failed or has ended processing b
 
 
 !https://github.com/xyeras/AnimalFarm/blob/eliace87-images/1.JPG!
-!https://github.com/xyeras/AnimalFarm/blob/Development/home page.PNG!
+!https://github.com/xyeras/AnimalFarm/home page.PNG!
 
                                Figure 1 - Index
 
