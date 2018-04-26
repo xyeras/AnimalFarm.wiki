@@ -6,7 +6,7 @@ This section provides a detailed description of all inputs into and outputs from
 
     3.1.1 User interfaces
 
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/Use%20Case%20Diagram%20Csci%20150%20-%20Page%201%20(3).jpeg!
+!https://github.com/xyeras/AnimalFarm/blob/Development/Use%20Case%20Diagram.png!
           User shall track data using a web application vs current paper methods
 Use Case Description
 Description of Overall System:
