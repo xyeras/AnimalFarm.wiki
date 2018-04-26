@@ -104,7 +104,7 @@ Figure 8 is where the user is able to finish the log of animal and complete its 
 
 ***
 **Class Diagram**
-!https://github.com/xyeras/AnimalFarm/blob/eliace87-images/AnimalFarm%20Class%20Diagram.png!
+!https://github.com/xyeras/AnimalFarm/blob/Development/class%20diagram.png!
 
 **3.2 Functional Requirements**
 This section includes the requirements that specify all the fundamental actions of the software system.
