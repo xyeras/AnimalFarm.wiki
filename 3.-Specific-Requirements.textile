@@ -114,14 +114,16 @@ This section includes the requirements that specify all the fundamental actions 
 3.2.1.1 Functional requirement 1.1
 
 **ID: FR1**
-TITLE: User/Client shall be able to access Main page
+TITLE: User/Client shall be able to access the Main page
 
-DESC: The main page of this application shall be open to access without the need of a password. From this page, the user shall have access to buttons that will take them to a home page, a register page, and a login page.
+DESC: The main page of this application shall be open to access without the need for a password. From this page, the user shall have access to buttons that will take them to a home page, a register page, and a login page.
 
 **ID: FR2**
 TITLE: User/Client shall be able to access a home page
 
-DESC: This page will require that a user has logged in. On this page the user shall have access to buttons that shall take them to view data, add data, edit data, and heat checks (shows the number of heat checks for that date).
+DESC: This page shall require that a user be logged in. On this page, the user shall have access to buttons that shall take them to view data, add data, edit data, and heat checks (shows the number of heat checks for that date).
+
+DEP: FR11, FR12
      
 **ID: FR3**
 TITLE: User shall view Data
