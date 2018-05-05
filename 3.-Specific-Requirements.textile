@@ -154,28 +154,29 @@ newPen: if the boar was moved to a different pen
 
 comm: what type of insemination was used and who did it
 
-DEP: FR2
+DEP: FR2, FR11, FR12
 
 **ID: FR4**
 TITLE: User shall Add Data
 
 DESC:  User shall access a web page from the main page where they shall add data (pen, notch, tag, breed, date 1, boar 1, date 2, boar 2, heat, date 3, line, new pen, comments) *Reference FR2 for data descriptions
 
-DEP: FR2
+DEP: FR2, FR11, FR12
 
 **ID: FR5**
 TITLE: User shall Search Data
 
 DESC: The user shall be able to search their data entries by keywords or drop down menu options (pen,notch, tag,breed,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions and edit them by pressing a button in main page
 
-DEP: FR2, FR6
+DEP: FR2, FR6, FR11, FR12
     
 
 **ID: FR6**
 TITLE: User shall Search and Select Data to Edit
 
 DESC: The user shall be able to search their data entries and edit them by row. 
-DEP: FR2, FR5
+
+DEP: FR2, FR5, FR11, FR12
 
 
 **ID: FR7**
@@ -183,20 +184,22 @@ TITLE: Add More Data
 
 DESC: User shall add data (pen,notch, tag,breed,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions
 
+DEP: FR11, FR12
+
 
 **ID: FR8**
 TITLE: User shall view heat checks 
 
 DESC: The user shall be able to view which rows need a heat check that date (Date3: 20 days after Date2). A user shall select a row to edit and takes them to the edit page where they shall complete the edit of that row.
 
-DEP: FR2
+DEP: FR2, FR11, FR12
 
 **ID: FR9**
 TITLE: User shall edit rows that need a heat check
 
 DESC: The user shall edit the heat, line, newPen, and comment fields. **Reference FR2 for data descriptions
 
-DEP: FR2, FR8
+DEP: FR2, FR8, FR11, FR12
      
 **ID: FR10**
 TITLE: Go Home button 
