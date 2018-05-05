@@ -211,7 +211,7 @@ DEP: FR2
 **ID: FR11**
 TITLE: The user shall be able to register with the site.
 
-DESC: From the main page each user will be allowed to register for the site. They shall provide their email, full name, and a password for a successful registration. 
+DESC: From the main page each user will be allowed to register for the site. They shall provide their email, full name, and a password for a successful registration. They shall complete registration with following the prompts in thier email.
 
 DEP: FR1
 
