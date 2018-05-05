@@ -116,7 +116,7 @@ This section includes the requirements that specify all the fundamental actions 
 **ID: FR1**
 TITLE: User/Client shall be able to access Main page
 
-DESC: The main page of this application shall be open to access without the need of password. From this page the user shall have access to buttons that will take them to a home page, a register page, and a login page.
+DESC: The main page of this application shall be open to access without the need of a password. From this page, the user shall have access to buttons that will take them to a home page, a register page, and a login page.
 
 **ID: FR2**
 TITLE: User/Client shall be able to access a home page
@@ -126,7 +126,7 @@ DESC: This page will require that a user has logged in. On this page the user sh
 **ID: FR3**
 TITLE: User shall view Data
 
-DESC: User shall be able to press a button in main page to view their existing Data. User shall view a row(s) of data containing pen, notch, tag, breed, date1, boar1, date2, boar2, heat, date3, line, newPen, comm. User shall be able to view a pie chart of the number of different breeds in the database.
+DESC: User shall be able to press a button on the main page to view only their existing Data. User shall view a row(s) of data containing the pen, notch, tag, breed, date 1, boar 1, date 2, boar 2, heat, date 3, line, newPen, and comments fields. 
 
 pen: which pen the pregnant pig is in
 
@@ -136,15 +136,15 @@ tag: an identification mark for a pig
 
 breed: the breed of the first boar
 
-date1: the first date the boar in the pen was inseminated 
+date 1: the first date the boar in the pen was inseminated 
 
-boar1: the sperm of the boar that was used to inseminate the boar in the pen on date1
+boar 1: the sperm of the boar that was used to inseminate the boar in the pen on date1
 
-date2: the day after date1, the 2nd day the boar in the pen was inseminated (could be the sperm of boar1 or a different boar's sperm)
+date 2: the day after date1, the 2nd day the boar in the pen was inseminated (could be the sperm of boar1 or a different boar's sperm)
 
 heat: mark that the temperature of the pig was okay
 
-date3: the date the heat (heat check) was done or shall be on
+date 3: the date the heat (heat check) was done or shall be on
 
 line: an additional comment section
 
@@ -157,23 +157,23 @@ DEP: FR2
 **ID: FR4**
 TITLE: User shall Add Data
 
-DESC:  User shall access a web page from main page where they shall add data (pen,notch,tag,breed,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) *Reference FR2 for data descriptions
+DESC:  User shall access a web page from the main page where they shall add data (pen, notch, tag, breed, date 1, boar 1, date 2, boar 2, heat, date 3, line, new pen, comments) *Reference FR2 for data descriptions
 
 DEP: FR2
 
 **ID: FR5**
-TITLE: User Search Data
+TITLE: User shall Search Data
 
 DESC: The user shall be able to search their data entries by keywords or drop down menu options (pen,notch, tag,breed,date1,boar1,date2,boar2,heat,date3,line,new pen,comments) **Reference FR2 for data descriptions and edit them by pressing a button in main page
 
-DEP: FR2,FR6
+DEP: FR2, FR6
     
 
 **ID: FR6**
-TITLE: User Search and Select Data to Edit
+TITLE: User shall Search and Select Data to Edit
 
 DESC: The user shall be able to search their data entries and edit them by row. 
-DEP: FR2,FR5
+DEP: FR2, FR5
 
 
 **ID: FR7**
@@ -190,32 +190,40 @@ DESC: The user shall be able to view which rows need a heat check that date (Dat
 DEP: FR2
 
 **ID: FR9**
-TITLE: User shall edit rows that needs a heat check
+TITLE: User shall edit rows that need a heat check
 
-DESC: The user shall edit the heat,line,newPen, and comm fields. **Reference FR2 for data descriptions
+DESC: The user shall edit the heat, line, newPen, and comment fields. **Reference FR2 for data descriptions
 
-DEP: FR2,FR8
+DEP: FR2, FR8
      
 **ID: FR10**
 TITLE: Go Home button 
 
-DESC: Every web page shall have a button to press so it shall navigate to main page
+DESC: Every web page shall have a button to press so it shall navigate to the main page
 
 DEP: FR2
 
 **ID: FR11**
 TITLE: The user shall be able to register with the site.
 
-DESC: From the main page each user will be allowed to register for the site. They will provide their email, full name, and a password.
+DESC: From the main page each user will be allowed to register for the site. They shall provide their email, full name, and a password for a successful registration. 
 
 DEP: FR1
 
 **ID: FR12**
-TITLE: The user shall be able to login and logout of the website
+TITLE: The user shall be able to log in and log out of the website
 
-DESC: From the main page, the user can login or out of the site. A login is required for the more important pages in the site.
+DESC: From the main dashboard page, the user can login or out of the site. A login shall be required for the more important pages in the site. In the case of a forgotten password, the user shall be able to set a new password in the login page. 
 
 DEP: FR1
+
+**ID: FR13**
+TITLE: The user shall be able to view a data analysis of the breeds for all data entries 
+
+DESC: When the user chooses to view data they shall also have data analysis in regards to the type of breeds present in the data entered thus far. They shall be shown a breakdown of the percentage of each breed. 
+
+DEP: FR1, FR3
+
 
 
 ***  
@@ -224,12 +232,12 @@ DEP: FR1
 **ID: NFR1**
 TITLE: fast response time
 
-DESC: The data shall be retrieved from the database and displayed within 3 seconds.
+DESC: Anytime the data is needed it shall be retrieved from the database and displayed within 3 seconds.
      
 **ID: NFR2**
 TITLE: Easy navigation
 
-DESC: The user shall easily navigate the website.
+DESC: The user shall easily navigate all aspects of the website.
 
 ***
 
@@ -240,7 +248,7 @@ The requirements in this section provide a detailed specification of the user in
 
 **ID: QR1**
 TITLE: Navigation
-DESC: Navigation of web pages shall be smooth and fast (no more than 3 second to load entire page)
+DESC: Navigation of web pages shall be smooth and fast (no more than 3 seconds to load an entire page)
 
 ***
 **3.5 Design constraints**
@@ -267,7 +275,7 @@ To be covered in CSCI 152
 
 To be covered in CSCI 152
 
-3.6.4 Mantainability
+3.6.4 Maintainability
 
 To be covered in CSCI 152
 
