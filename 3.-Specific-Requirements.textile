@@ -224,11 +224,7 @@ TITLE: The user shall be able to view a data analysis of the breeds for all data
 
 DESC: When the user chooses to view data they shall also have data analysis in regards to the type of breeds present in the data entered thus far. They shall be shown a breakdown of the percentage of each breed. 
 
-DEP: FR1, FR3
-
-
-
-***  
+DEP: FR1, FR3  
 
 **3.3 Non-Functional Requirements**
 **ID: NFR1**
