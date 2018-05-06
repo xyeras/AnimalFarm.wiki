@@ -278,7 +278,7 @@ A user shall only be able to view and edit any data that they themselves put int
 
 3.6.4 Maintainability
 
-To be covered in CSCI 152
+Our website should be 
 
 3.6.5 Portability
 
