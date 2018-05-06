@@ -220,9 +220,16 @@ TITLE: The user shall be able to log in and log out of the website
 
 DESC: From the main dashboard page, the user can login or out of the site. A login shall be required for the more important pages in the site. In the case of a forgotten password, the user shall be able to set a new password in the login page. 
 
-DEP: FR1
+DEP: FR1, FR11
 
 **ID: FR13**
+TITLE: Each user shall have their own workspace
+
+DESC: Upon logging in successfully the user shall have access to manipulate the data that only they shall enter. That is, the data that the user shall see is the data that shall have entered. 
+
+DEP: FR12 
+
+**ID: FR14**
 TITLE: The user shall be able to view a data analysis of the breeds for all data entries 
 
 DESC: When the user chooses to view data they shall also have data analysis in regards to the type of breeds present in the data entered thus far. They shall be shown a breakdown of the percentage of each breed. 
