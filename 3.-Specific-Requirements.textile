@@ -266,15 +266,15 @@ The requirements in this section specify the required reliability, availability,
 
 3.6.1 Reliability
 
-To be covered in CSCI 152
+A user shall be able to view any information stored on the site whenever they need, during the hours the site is up. The website should not crash when multiple people are trying to store or access information.
 
 3.6.2 Availability
 
-To be covered in CSCI 152
+Our website shall be available for almost all hours during the day, minus the hour or so during the night when our website host closes our site. A user shall be able to access the site from any device that has a web browser, and an active internet connection.
 
 3.6.3 Security
 
-To be covered in CSCI 152
+A user shall only be able to view and edit any data that they themselves put into the website. A user shall be logged in to be able to add new data, edit data, or view data.
 
 3.6.4 Maintainability
 
