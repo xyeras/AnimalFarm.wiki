@@ -17,6 +17,6 @@ The initial release had the requirements that build up the foundation of the app
 
 The first sprint prioritized editing the final product from the first semester, to make it more like how our customer would like. This involved both removing and refactoring features from the first product.
 
-The second sprint focused on having a functional login system, and making sure that each page with important information can only be accesses by those with logins, and each logged in user can only see and edit their own information.
+The second sprint focused on having a functional login system, and making sure that each page with important information can only be accessed by those with logins, and each logged in user can only see and edit their own information.
 
-The third sprint focused on testing the back end of the website, as the front end of the website will be tested out by our client.
+The third sprint focused on testing the website. Our front end testing will be handled in part by a group of willing volunteers, who would directly benefit from our website, as well as a testing script so we could test ourselves. Our back end testing will be handled through a mix of different testing facilitators.
